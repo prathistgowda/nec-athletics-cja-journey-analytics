@@ -62,3 +62,9 @@ MIT License.
 - **Hold / rollback trigger:** Person count cannot be reconciled fragments → persons. Restate with the definition, never publish the inflated number.
 
 Synthetic, deterministic proof only — verify product behaviour against current Adobe Experience League documentation and sandbox evidence before applying to a live org.
+
+## Resume skill mapping
+
+CJA connections, data views, segments, calculated metrics, derived fields, waterfall/fallout, attribution, and A/B measurement — the resume's New England College CJA work (Apr–Jul 2023), with illustrative synthetic figures only.
+
+No client name or client data is published here; examples are synthetic and labelled.
