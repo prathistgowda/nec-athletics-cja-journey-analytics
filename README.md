@@ -52,3 +52,13 @@ No dependencies. Deterministic engine in `src/engine.js`; UI in `index.html` + `
 - Consent Propagation & Suppression Proof Engine — https://github.com/prathistgowda/consent-propagation-suppression-proof-engine
 
 MIT License.
+
+
+## Expert decision brief
+
+- **Decision:** Trust the fallout or restate it — ECID-only counting inflates persons.
+- **Failure seam:** Cross-domain visits split one prospective student into several reported persons; game-day spikes blend into recruiting intent.
+- **Proof to demand:** Person definition stated before the chart; cross-domain identity stitching verified; data view, segment, and attribution window fixed and named; consent scope checked before AJO follow-up.
+- **Hold / rollback trigger:** Person count cannot be reconciled fragments → persons. Restate with the definition, never publish the inflated number.
+
+Synthetic, deterministic proof only — verify product behaviour against current Adobe Experience League documentation and sandbox evidence before applying to a live org.
